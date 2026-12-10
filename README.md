@@ -1,77 +1,42 @@
-<h6 align="left">À propos de moi</h6>
+# Hello, I'm Pankaj Doharey
 
-<h1 align="center">Hi there👋, i am Pankaj Doharey (Metacritical)</h1>
-<h3 align="center">I am a Fullstack (Polyglot) Developer.</h3>
+### Forward Deployed AI Engineer · Bengaluru, India
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=metacriticall&&style=flat-square" align="center" />
-  <!-- <a href="https://www.buymeacoffee.com/metacritical" target="_blank" style="display: inline-block;">
-    <img src="https://img.shields.io/badge/Donate-Buy%20Me%20A%20Coffee-orange.svg?style=flat-square&logo=buymeacoffee"align="center"/>
-  </a> -->
-</div>
+I work alongside customer teams to build and deploy real-time voice AI, enterprise retrieval, and agent systems.
 
-## Skills and languages:
-------------------------
+---
 
-<div align="center" valign="top" width="33%">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rails-original-wordmark.svg" alt="Ruby on Rails" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/ruby-original-wordmark.svg" alt="Ruby" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /> 
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="50" />  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/electron-original.svg" alt="Electron" height="50" />
-<div align="center">  
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /> 
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" />   
-</div>
-</div>
+I'm a Principal AI Engineer at Voxlogic. I work with insurer and clinic teams to turn call flows, data retention rules, and telephony constraints into acceptance criteria. I build the prototypes, evaluate them on customer workflows, and stay through integration and rollout.
 
+I built **VoxBridge**, a Java gateway that connects Asterisk/SIP to Amazon Nova Sonic and Gemini Live and handles turn-taking, interruptions, and session handoff. I also built tenant-scoped RAG with hybrid retrieval and query rewriting, evaluated it on customer call sets, and deployed into customer AWS accounts with monitoring, runbooks, and rollback plans.
 
+Previously at **ZenDiffusion**, I built image generation workflows with Stable Diffusion and Replicate and compared providers on output quality, latency, and cost.
 
-## Connect with me
-------------------
-<div align="center">
-<a href="https://github.com/metacritical" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/pankajdoharey" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/pankaj-doharey" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/pankajdoharey" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://gitlab.com/pankajdoharey" target="_blank">
-<img src=https://img.shields.io/badge/gitlab-330F63.svg?&style=for-the-badge&logo=gitlab&logoColor=white alt=gitlab style="margin-bottom: 5px;" />
-</a>
-<a href="https://dev.to/metacritical" target="_blank">
-<img src=https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white alt=devto style="margin-bottom: 5px;" />
-</a>
-<a href="https://medium.com/@metacritical" target="_blank">
-<img src=https://img.shields.io/badge/medium-%23292929.svg?&style=for-the-badge&logo=medium&logoColor=white alt=medium style="margin-bottom: 5px;" />
-</a>  
-</div>  
-<br />
-  
-  
-<br/>  
+### 🛠️ Things I code with
 
+![Java](https://img.shields.io/badge/Java-263238?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-<!--
-**metacritical/metacritical** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ⚡ At a glance
 
-Here are some ideas to get you started:
+- **Customer deployment:** requirements and acceptance criteria, rapid prototyping, evaluation, integration, and production rollout.
+- **Applied AI:** real-time voice, tenant-scoped RAG, hybrid retrieval, query rewriting, and agent orchestration.
+- **Production engineering:** SIP and WebSockets, AWS Bedrock, CloudWatch, PostgreSQL, and Redis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Selected projects and research
+
+- **[AntonCode](https://github.com/AntonFoundry/antoncode)** — A macOS coding agent workspace with a custom harness for model providers and tools. I built c0ntext to preserve project decisions and source links across sessions. [Project site](https://antonfoundry.github.io/antonweb/)
+- **[BlueAnt](https://github.com/metacritical/blueant)** — A local-first macOS assistant for dictation, document retrieval, and neural text-to-speech. [Project site](https://selfdotsend.com/blueant/)
+- **[TeensyVAD](https://teensyai.github.io/teensyvad/)** — Compact voice activity detection at 8 kHz for streaming telephony, with published comparisons of MLP and GRU models.
+- **[TensorRB](https://github.com/metacritical/tensor)** and **[Bender](https://github.com/metacritical/Bender)** — Native tensor operations in Ruby and C, and compiler work targeting Apple Neural Engine.
+- **Bridge Neural Networks** — A research proposal on using transformer hidden states to select tools and query retrieval systems.
+
+### 🤝 Where to find me
+
+[Self Dot Send · Engineering blog](https://selfdotsend.com/) · [LinkedIn](https://www.linkedin.com/in/pankaj-doharey/)
