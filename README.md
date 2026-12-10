@@ -2,7 +2,7 @@
 
 <h1 align="center">Hello, I'm Pankaj Doharey</h1>
 
-<h3 align="center">Forward Deployed AI Engineer · Bengaluru, India</h3>
+<h3 align="center">Forward Deployed AI Engineer · Emerald City of Oz (India)</h3>
 
 <p align="center">I work alongside customer teams to build and deploy real-time voice AI, enterprise retrieval, and agent systems.</p>
 
