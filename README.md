@@ -1,8 +1,10 @@
-# Hello, I'm Pankaj Doharey
+![Engineering workbench illustration showing a neural network, a voice waveform, and a software workflow](assets/profile-banner.png)
 
-### Forward Deployed AI Engineer · Bengaluru, India
+<h1 align="center">Hello, I'm Pankaj Doharey</h1>
 
-I work alongside customer teams to build and deploy real-time voice AI, enterprise retrieval, and agent systems.
+<h3 align="center">Forward Deployed AI Engineer · Bengaluru, India</h3>
+
+<p align="center">I work alongside customer teams to build and deploy real-time voice AI, enterprise retrieval, and agent systems.</p>
 
 ---
 
