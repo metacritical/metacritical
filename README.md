@@ -1,4 +1,4 @@
-![Engineering workbench illustration showing a neural network, a voice waveform, and a software workflow](assets/profile-banner.png)
+![Illustrative collage of VoxBridge call turn-taking, PyTorch tensors and evaluation, and an agent deployment workflow](assets/profile-banner.png)
 
 <h1 align="center">Hello, I'm Pankaj Doharey</h1>
 
