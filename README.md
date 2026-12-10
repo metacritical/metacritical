@@ -8,7 +8,7 @@
 
 ---
 
-I'm a Principal AI Engineer at Voxlogic. I work with insurer and clinic teams to turn call flows, data retention rules, and telephony constraints into acceptance criteria. I build the prototypes, evaluate them on customer workflows, and stay through integration and rollout.
+I'm a Principal AI Architect at Voxlogic. I work with insurer and clinic teams to turn call flows, data retention rules, and telephony constraints into acceptance criteria. I build the prototypes, evaluate them on customer workflows, and stay through integration and rollout.
 
 I built **VoxBridge**, a Java gateway that connects Asterisk/SIP to Amazon Nova Sonic and Gemini Live and handles turn-taking, interruptions, and session handoff. I also built tenant-scoped RAG with hybrid retrieval and query rewriting, evaluated it on customer call sets, and deployed into customer AWS accounts with monitoring, runbooks, and rollback plans.
 
